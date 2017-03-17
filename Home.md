@@ -8,4 +8,4 @@ This feature adds a way to define multiple T&C and the context which they block.
 
 ## Technical Docs
 - [Integrating with extensions](https://github.com/techjoomla/terms-conditions-manager/wiki/Functional-Documentation-of-T-&-C-Manager)
-- [Database Design](https://github.com/techjoomla/terms-conditions-manager/wiki/Database-Design)
+- [Database Design](https://github.com/techjoomla/terms-conditions-manager/wiki/Database-Schema)
