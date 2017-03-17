@@ -1,5 +1,5 @@
 # Terms & Condition Manager
-Several areas in the Portal need users to accept to T&C before they can start using the areas. We need a way to define multiple T&C and have a user accept them before they can access the respective pages.
+Terms & Condition Manager is used for several areas in the Portal that needs for users to accept to T&C before they can start using the areas. We need a way to define multiple T&C and have a user accept them before they can access the respective pages.
 
 This feature adds a way to define multiple T&C and the context which they block. Once the user accepts the respective T&C the context becomes available to him.
 
