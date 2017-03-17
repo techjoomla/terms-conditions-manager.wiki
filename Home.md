@@ -1,15 +1,11 @@
-Table structure of T & C component:
+# Terms & Condition Manager
+Several areas in the Portal need users to accept to T&C before they can start using the areas. We need a way to define multiple T&C and have a user accept them before they can access the respective pages.
 
-1.Table: tc_content
-
-tc_id, version, client, content[body], start_date, created_date, modified_date, global, groups, rs_blacklist, enforce_delay
-
-2.Table: tc_pattern
-
-tc_id, option, view, params, client
-
-3.tc_users
-
-user_id, tc_id, accepted_date, params, client
+This feature adds a way to define multiple T&C and the context which they block. Once the user accepts the respective T&C the context becomes available to him.
 
 
+## User Docs
+
+## Technical Docs
+- [Integrating with extensions](integrating-with-extensions)
+- [Database Design](database-schema)
