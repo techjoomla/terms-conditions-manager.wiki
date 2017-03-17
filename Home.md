@@ -7,5 +7,5 @@ This feature adds a way to define multiple T&C and the context which they block.
 ## User Docs
 
 ## Technical Docs
-- [Integrating with extensions](integrating-with-extensions)
+- [Functional Documentation](Functional Documentation)
 - [Database Design](database-schema)
