@@ -1,0 +1,9 @@
+## Install the T & C manager component on your site
+To use T & C manager for specific extension by creating unique T & C from T & C Manager. When you create the T & C then you need to add unique 'version and client' for that T & C. Client field contains the access page URL. Once the stored client URL matches with site URL then T & C page will be displayed for accepting the T & C.
+All T & C's get stored in #__tc_content database table. T & c manager developers can use the following code to save the T & C's.
+## Sample format of Array object file
+```
+
+```
+
+## Install the T & C manager plugin on your site

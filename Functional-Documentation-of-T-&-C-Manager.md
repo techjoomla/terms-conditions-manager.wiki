@@ -1,1 +1,0 @@
-Functional Documentation of T & C Manager
