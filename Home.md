@@ -7,5 +7,5 @@ This feature adds a way to define multiple T&C and the context which they block.
 ## User Docs
 
 ## Technical Docs
-- [Integrating with extensions](https://github.com/techjoomla/terms-conditions-manager/wiki/Functional-Documentation-of-T-&-C-Manager)
+- [Integrating with extensions](https://github.com/techjoomla/terms-conditions-manager/wiki/Integrating-with-extensions)
 - [Database Design](https://github.com/techjoomla/terms-conditions-manager/wiki/Database-Schema)
