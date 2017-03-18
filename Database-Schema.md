@@ -30,7 +30,7 @@ This table is used for storing client, option, view & params of URL
 | view | VARCHAR |
 | params | VARCHAR |
 
-**#__tc_acceptance**
+**#__tc_users**
 
 This table stores the accepted users T & C entries. 
 
