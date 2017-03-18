@@ -7,6 +7,7 @@ This table is used for storing the Terms & Conditions with the combination of un
 | Column Name | Data Type |
 |:-----------------|:-------------|
 | id | INT |
+| title | VARCHAR |
 | version | INT |
 | client | VARCHAR |
 | content | VARCHAR |
