@@ -6,7 +6,7 @@ All T & C's get stored in #__tc_content database table. T & C manager developers
 
 ### Array object fileds for creating T & C.
 ```
-tc_id, title, version, client, URL_pattern[view,option,params], content[body], start_date, global, groups, is_blacklist, enforce_delay,created_on, modified_on
+tc_id, title, version, client, URL_pattern[option,view,params], content[body], start_date, global, groups, is_blacklist, enforce_delays_day,created_on, modified_on
 ```
 URL_pattern [view,option,params] is add more field for adding view,option,params values of URL. These fields are stored in #__tc_pattern table. Below is the entry fields of #__tc_pattern table.
 ```
@@ -38,11 +38,11 @@ Ex. of Create T & C form:
 
 4.URL_pattern:[Add More field]  -->  Construct T & C view URL 
 
-	>> Option[add component name],View[add view name] & params[add extra parameter] - [textbox]
+	>> Option[add component name],View[add view name] - [textbox]
 	
-	I.   Option = "com_tjlms"	 View = "report" 	Params = " " 		+[add] *[remove] 
-	II.  Option = "com_subusers"     View = "partner" 	Params = " " 		+[add] *[remove]
-	III. Option = " "                View = " " 	        Params = " " 		+[add] *[remove]
+	I.   Option = "com_tjlms"	 View = "report" 	*[remove] 
+	II.  Option = "com_subusers"     View = "partner" 	*[remove]
+	III. Option = " "                View = " " 	        +[add]   *[remove]
 	
 5.Content[body]= "All T & C's" - [textarea] --> Add your all T & C's in a list format
 
