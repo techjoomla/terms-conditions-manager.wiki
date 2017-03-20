@@ -26,8 +26,10 @@ user_id, tc_id, client, accepted_date, params.
 ```
 
 ## Install the T & C manager component
-Once you install the T & C Manager component then you can create the T & C's. Below is the screenshot of Create new T & C form.
+Once you install the T & C Manager component then you can create the T & C's. Below is the form field of Create new T & C form.
 ```
+Ex. of Create T & C form:
+
 1.Title = "T & C for TJLMS and Subusers"- [textbox] --> Title of your T & C
 
 2.Version = "1.1" - [textbox] --> Unique Version of your T & C
@@ -52,7 +54,7 @@ Once you install the T & C Manager component then you can create the T & C's. Be
 
 9.Is Blacklist : Yes | No [Radio buttons]--> Yes - To show your T & C for selected list of user groups. No - To show your T & C for non selected list of user groups.
 
-10.Enforce Delay: "5" - [textbox] --> Here after 5 days[Ex. 5 days] system will enforce to users for accepting T & C. You can add any limit days.
+10.Enforce Delays Day: "5" - [textbox] --> Here after 5 days[Ex. 5 days] system will enforce to users for accepting T & C. You can add any limit days.
 
 ```
 ## Install the T & C manager system plugin
