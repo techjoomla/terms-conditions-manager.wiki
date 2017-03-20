@@ -22,8 +22,9 @@ This table is used for storing the Terms & Conditions with the combination of un
 | modified_by | INT | id of user who modified the T&C |
 
 Keys
+
 | Name | Type | Fields |
-| ---- | ---- | -----   |
+|:----- |:----- |:-----   |
 | tc_id | PRIMARY | tc_id |
 | client_version | UNIQUE | client, version |
 
@@ -54,5 +55,5 @@ This table stores the accepted users T & C entries.
 
 Keys
 | Name | Type | Fields |
-| ---- | ---- | -----   |
+|:---- |:---- |:-----   |
 | user_tc | UNIQUE | user_id, tc_id |
