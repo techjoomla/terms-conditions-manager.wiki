@@ -28,6 +28,31 @@ user_id, tc_id, client, accepted_date, params.
 ## Install the T & C manager component
 Once you install the T & C Manager component then you can create the T & C's. Below is the screenshot of Create new T & C form.
 
+1.Title = "T & C for TJLMS and Subusers"- [textbox] --> Title of your T & C
+
+2.Version = "1.1" - [textbox] --> Unique Version of your T & C
+
+3.Client = "TJLMS and Subusers"- [textbox] -->  Unique Client of your T & C
+
+4.URL_pattern:[Add More field]  -->  Construct T & C view URL 
+
+	>> Option[add component name],View[add view name] & params[add extra parameter] - [textbox]
+	
+	I.	 Option = "com_tjlms"	 View = "report" 	Params = " " 		+[add] *[remove] 
+	II.  Option = "com_subusers" View = "partner" 	Params = " " 		+[add] *[remove]
+	III. Option = " 		   " View = " 		" 	Params = " " 		+[add] *[remove]
+	
+5.Content[body]= "All T & C's" - [textarea] --> Add your all T & C's in a list format
+
+6.Start Date : "25/04/2017" - [datepicker] --> Add feature date for starting to accept T & C on pages for users
+
+7.Global : Yes | No [Radio buttons]--> Yes - To show your T & C on all view pages. No - To show your T & C on URL_pattern pages only
+
+8.Groups : Select user types [multiselect dropdown list] 
+
+9.Is Blacklist : Yes | No [Radio buttons]--> Yes - To show your T & C for selected list of user groups. No - To show your T & C for non selected list of user groups.
+
+10.Enforce Delay: "5" - [textbox] --> Here after 5 days[Ex. 5 days] system will enforce to users for accepting T & C. You can add any limit days.
 
 ## Install the T & C manager system plugin
 ### Manage T & C URL's for showing latest T & C
