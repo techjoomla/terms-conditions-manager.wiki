@@ -54,6 +54,7 @@ This table stores the accepted users T & C entries.
 
 
 Keys
+
 | Name | Type | Fields |
-|:---- |:---- |:-----   |
+|:----- |:----- |:----- |
 | user_tc | UNIQUE | user_id, tc_id |
