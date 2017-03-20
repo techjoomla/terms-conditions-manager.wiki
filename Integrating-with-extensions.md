@@ -27,7 +27,7 @@ user_id, tc_id, client, accepted_date, params.
 
 ## Install the T & C manager component
 Once you install the T & C Manager component then you can create the T & C's. Below is the screenshot of Create new T & C form.
-
+```
 1.Title = "T & C for TJLMS and Subusers"- [textbox] --> Title of your T & C
 
 2.Version = "1.1" - [textbox] --> Unique Version of your T & C
@@ -38,9 +38,9 @@ Once you install the T & C Manager component then you can create the T & C's. Be
 
 	>> Option[add component name],View[add view name] & params[add extra parameter] - [textbox]
 	
-	I.	 Option = "com_tjlms"	 View = "report" 	Params = " " 		+[add] *[remove] 
-	II.  Option = "com_subusers" View = "partner" 	Params = " " 		+[add] *[remove]
-	III. Option = " 		   " View = " 		" 	Params = " " 		+[add] *[remove]
+	I.   Option = "com_tjlms"	 View = "report" 	Params = " " 		+[add] *[remove] 
+	II.  Option = "com_subusers"     View = "partner" 	Params = " " 		+[add] *[remove]
+	III. Option = " "                View = " " 	        Params = " " 		+[add] *[remove]
 	
 5.Content[body]= "All T & C's" - [textarea] --> Add your all T & C's in a list format
 
@@ -54,6 +54,7 @@ Once you install the T & C Manager component then you can create the T & C's. Be
 
 10.Enforce Delay: "5" - [textbox] --> Here after 5 days[Ex. 5 days] system will enforce to users for accepting T & C. You can add any limit days.
 
+```
 ## Install the T & C manager system plugin
 ### Manage T & C URL's for showing latest T & C
 In this T & C system plugin, we will check 1st the user has accepted or not latest T & C. If he already accepted the latest T & C then that T & C's will not display again for that user.
