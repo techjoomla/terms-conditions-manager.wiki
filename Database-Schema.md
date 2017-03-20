@@ -15,11 +15,11 @@ This table is used for storing the Terms & Conditions with the combination of un
 | global | INT |
 | groups | INT |
 | is_blacklist | INT |
-| enforce_delay | INT |
+| enforce_delays_day | INT |
 | created_on | DATE |
 | modified_on | DATE |
 
-**#__tc_pattern**
+**#__tc_patterns**
 
 This table is used for storing client, option, view & params of URL
 
