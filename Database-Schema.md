@@ -15,7 +15,7 @@ This table is used for storing the Terms & Conditions with the combination of un
 | global | INT | |
 | groups | VARCHAR | |
 | is_blacklist | INT | |
-| enforce_delays_day | INT | |
+| enforce_delay_days | INT | |
 | created_on | DATETIME | |
 | modified_on | DATETIME |
 | created_by | INT | id of user who created the T&C  |
