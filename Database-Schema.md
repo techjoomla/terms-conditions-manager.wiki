@@ -46,8 +46,8 @@ This table stores the accepted users T & C entries.
 
 | Column Name | Data Type |
 |---------------|-----------|
-| user_id | INT |
 | tc_id | INT |
+| user_id | INT |
 | client | VARCHAR |
 | accepted_on | DATE |
 | params | VARCHAR |
