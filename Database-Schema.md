@@ -34,11 +34,14 @@ This table is used for storing client, option, view & params of URL
 
 | Column Name | Data Type |
 |---------------|-------------|
+| id    | INT |
 | tc_id | INT |
 | client | VARCHAR |
 | option | VARCHAR |
 | view | VARCHAR |
 | params | VARCHAR |
+
+id - is primary key
 
 **#__tc_acceptance**
 
