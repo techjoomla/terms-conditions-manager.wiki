@@ -52,7 +52,7 @@ This table stores the accepted users T & C entries.
 | tc_id | INT |
 | user_id | INT |
 | client | VARCHAR |
-| accepted_on | DATE |
+| accepted_date | DATE |
 | params | VARCHAR |
 
 
